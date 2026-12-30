@@ -16,6 +16,7 @@ Entries are ordered by the most precise verified publication date, newest first;
 
 ## Articles
 
+- [What happens when ARTEX breaks into a company where nothing is real? It burns 4.1 billion tokens](https://champike.medium.com/i-built-a-world-that-does-not-exist-and-let-an-ai-hacker-loose-in-it-b4aae50a2fee) (2026) - First-hand account of letting ARTEX loose in an open source honeypot maze, where it went 28 levels deep and neither of its two live reports mentioned a honeypot.
 - [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens) (2026) - Anthropic Frontier Red Team turns honeytokens into refusal strings caught by inference hooks, aborting an agent's completion the moment it reads one; replaying its Siren sandbox-escape eval, about 93% of escapes would have been stopped with no false positives. (code) [honeytokens](https://github.com/anthropics/honeytokens).
 - [The Third Wave: ARTEX and Agentic Offensive Frameworks (AOFs)](https://cloudsecurityalliance.org/artifacts/aof) (2026) - CSA CISO-community briefing naming deception one of its top three controls, to start this week by putting canary cloud keys and fake AI service keys in repositories and adding a decoy administrator account.
 - UK’s NCSC on [defending against agentic cyber attacks](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks) (2026) recommends honeytokens and tripwires for high-confidence alerts, and decoy systems, tarpits and fake “successes” to exhaust an agent’s time and attempt budget.
